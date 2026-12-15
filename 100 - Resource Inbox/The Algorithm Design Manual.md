@@ -5,6 +5,8 @@ resource_type: book
 author:
   - Steven S. Skiena
 url: https://link.springer.com/book/10.1007/978-3-030-54256-6
+started: 2026-10-01
+completed: 
 ---
 ## Overview
 
